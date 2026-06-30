@@ -1,0 +1,71 @@
+/* ==========================================================
+   Global Animations
+   ========================================================== */
+
+@keyframes float {
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes pulseGlow{
+
+    0%{
+        box-shadow:0 0 20px rgba(139,92,246,.15);
+    }
+
+    50%{
+        box-shadow:0 0 60px rgba(139,92,246,.4);
+    }
+
+    100%{
+        box-shadow:0 0 20px rgba(139,92,246,.15);
+    }
+
+}
+
+@keyframes rotateSlow{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+@keyframes gradientShift{
+
+    0%{
+        background-position:0%;
+    }
+
+    100%{
+        background-position:100%;
+    }
+
+}
+
+.float{
+    animation:float 5s ease-in-out infinite;
+}
+
+.glow{
+    animation:pulseGlow 3s infinite;
+}
+
+.rotate-slow{
+    animation:rotateSlow 18s linear infinite;
+}
